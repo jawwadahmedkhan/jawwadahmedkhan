@@ -26,11 +26,13 @@
 
 | Project | What it shows | Type |
 |---|---|---|
-| **Local SEO Audit Checklist** | Interactive audit that scores a local business and produces a priority fix list | Demo |
+| [**Local SEO Audit Checklist**](https://github.com/jawwadahmedkhan/local-seo-audit-checklist) | Interactive audit that scores a local business and produces a priority fix list | Demo |
 | **seo-3d-portfolio** | 3D portfolio website — design + front-end | Live |
-| **Keyword Cannibalization Checker** | Flags pages competing for the same keyword | Demo |
-| **Schema Markup Generator** | LocalBusiness / FAQ / Article JSON-LD builder | Coming soon |
-| **robots.txt Generator** | Build & test robots.txt rules with CMS presets | Coming soon |
+| [**Keyword Cannibalization Checker**](https://github.com/jawwadahmedkhan/keyword-cannibalization-checker) | Flags pages competing for the same keyword | Demo |
+| [**Schema Markup Generator**](https://github.com/jawwadahmedkhan/schema-markup-generator) | LocalBusiness / FAQ / Article JSON-LD builder | Tool |
+| [**robots.txt Generator**](https://github.com/jawwadahmedkhan/robots-txt-generator) | Build & test robots.txt rules with CMS presets | Tool |
+| [**SERP Preview Tool**](https://github.com/jawwadahmedkhan/serp-preview-tool) | Title/meta length checker with Google previews | Tool |
+| [**Meta Tags Generator**](https://github.com/jawwadahmedkhan/meta-tags-generator) | Open Graph & Twitter cards with share preview | Tool |
 
 > Demo projects are labelled as demos. No fake client results, no fake reviews,
 > no ranking guarantees — the proof here is the work itself.
