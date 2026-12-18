@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#131a33"/></linearGradient></defs>
+<rect x="4" y="4" width="372" height="322" rx="22" fill="url(#g)" stroke="#22d3ee" stroke-opacity=".65" stroke-width="2"/>
+<circle cx="58" cy="58" r="30" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee"/>
+<text x="58" y="70" text-anchor="middle" font-size="30">🔍</text>
+<text x="34" y="126" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#ffffff">SEO &amp; Local SEO</text>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif"><text x="34" y="150" font-size="19" fill="#cbd5e1">›  Technical &amp; on-page SEO</text><text x="34" y="184" font-size="19" fill="#cbd5e1">›  Google Business Profile</text><text x="34" y="218" font-size="19" fill="#cbd5e1">›  Citations &amp; NAP consistency</text><text x="34" y="252" font-size="19" fill="#cbd5e1">›  Keyword research</text><text x="34" y="286" font-size="19" fill="#cbd5e1">›  Audits with fix lists</text></g></svg>
